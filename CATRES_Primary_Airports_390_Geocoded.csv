@@ -1,0 +1,391 @@
+LOC_ID,ICAO,AIRPORT_NAME,CITY,STATE,HUB_FY25,ENPLANED_CY23,LAT,LON,ELEV_FT,TIMEZONE,POLYGON_SOURCE
+BHM,KBHM,Birmingham-Shuttlesworth International,Birmingham,Alabama,Small,1499005,33.563889,-86.752306,650.0,America/Chicago,EPA/NTAD layer
+DHN,KDHN,Dothan Regional,Dothan,Alabama,NonHub,35658,31.321018,-85.449478,400.8,America/Chicago,EPA/NTAD layer
+HSV,KHSV,Huntsville International-Carl T Jones Field,Huntsville,Alabama,Small,724135,34.637197,-86.775054,628.9,America/Chicago,EPA/NTAD layer
+BFM,KBFM,Mobile International,Mobile,Alabama,NonHub,10830,30.626781,-88.068091,26.2,America/Chicago,EPA/NTAD layer
+MOB,KMOB,Mobile Regional,Mobile,Alabama,NonHub,275342,30.691417,-88.242833,218.7,America/Chicago,EPA/NTAD layer
+MGM,KMGM,Montgomery Regional (Dannelly Field),Montgomery,Alabama,NonHub,181923,32.300639,-86.393972,232.0,America/Chicago,EPA/NTAD layer
+ANC,PANC,Ted Stevens Anchorage International,Anchorage,Alaska,Medium,2681818,61.174085,-149.998138,151.4,America/Anchorage,EPA/NTAD layer
+MRI,PAMR,Merrill Field,Anchorage,Alaska,NonHub,30269,61.213546,-149.844709,143.1,America/Anchorage,EPA/NTAD layer
+BRW,PABR,Wiley Post-Will Rogers Memorial,Barrow,Alaska,NonHub,41579,71.284861,-156.768583,48.9,America/Anchorage,EPA/NTAD layer
+BET,PABE,Bethel,Bethel,Alaska,NonHub,153548,60.778556,-161.837167,128.8,America/Anchorage,EPA/NTAD layer
+CDV,PACV,Merle K (Mudhole) Smith,Cordova,Alaska,NonHub,18244,60.49164,-145.477558,53.0,America/Anchorage,EPA/NTAD layer
+SCC,PASC,Deadhorse,Deadhorse,Alaska,NonHub,82296,70.194754,-148.465165,67.4,America/Anchorage,EPA/NTAD layer
+DLG,PADL,Dillingham,Dillingham,Alaska,NonHub,34815,59.044667,-158.5055,82.0,America/Anchorage,EPA/NTAD layer
+FAI,PAFA,Fairbanks International,Fairbanks,Alaska,Small,548679,64.815356,-147.856667,439.0,America/Anchorage,EPA/NTAD layer
+GAL,PAGA,Edward G Pitka Sr,Galena,Alaska,NonHub,11758,64.73619,-156.934555,153.7,America/Anchorage,EPA/NTAD layer
+HOM,PAHO,Homer,Homer,Alaska,NonHub,34682,59.645549,-151.476595,84.3,America/Anchorage,EPA/NTAD layer
+JNU,PAJN,Juneau International,Juneau,Alaska,NonHub,440279,58.354712,-134.578471,25.3,America/Anchorage,EPA/NTAD layer
+ENA,PAEN,Kenai Municipal,Kenai,Alaska,NonHub,67062,60.573278,-151.244833,99.6,America/Anchorage,EPA/NTAD layer
+KTN,PAKT,Ketchikan International,Ketchikan,Alaska,NonHub,148645,55.354083,-131.711222,92.4,America/Anchorage,EPA/NTAD layer
+AKN,PAKN,King Salmon,King Salmon,Alaska,NonHub,38021,58.676493,-156.648691,73.4,America/Anchorage,EPA/NTAD layer
+AKW,PAKW,Klawock,Klawock,Alaska,NonHub,16733,55.579222,-133.076,79.7,America/Anchorage,EPA/NTAD layer
+ADQ,PADQ,Kodiak,Kodiak,Alaska,NonHub,85183,57.749794,-152.493944,78.7,America/Anchorage,EPA/NTAD layer
+OTZ,PAOT,Ralph Wien Memorial,Kotzebue,Alaska,NonHub,60124,66.884806,-162.598139,15.4,America/Anchorage,EPA/NTAD layer
+OME,PAOM,Nome,Nome,Alaska,NonHub,66883,64.512555,-165.444394,40.6,America/Anchorage,EPA/NTAD layer
+PSG,PAPG,Petersburg James A Johnson,Petersburg,Alaska,NonHub,24921,56.801472,-132.946222,113.2,America/Juneau,EPA/NTAD layer
+SIT,PASI,Sitka Rocky Gutierrez,Sitka,Alaska,NonHub,96214,57.046834,-135.361069,26.5,America/Anchorage,EPA/NTAD layer
+DUT,PADU,Unalaska,Unalaska,Alaska,NonHub,19201,53.898944,-166.545028,23.3,America/Anchorage,EPA/NTAD layer
+WRG,PAWG,Wrangell,Wrangell,Alaska,NonHub,14323,56.484333,-132.369833,44.0,America/Anchorage,EPA/NTAD layer
+YAK,PAYA,Yakutat,Yakutat,Alaska,NonHub,12105,59.503323,-139.660268,39.7,America/Anchorage,EPA/NTAD layer
+FLG,KFLG,Flagstaff Pulliam,- Flagstaff,Arizona,NonHub,73992,35.140316,-111.669241,7014.7,America/Phoenix,EPA/NTAD layer
+IWA,KIWA,Phoenix-Mesa Gateway,Mesa,Arizona,Small,964132,33.307824,-111.655459,1384.1,America/Phoenix,EPA/NTAD layer
+PGA,KPGA,Page Municipal,Page,Arizona,NonHub,15953,36.926069,-111.448351,4316.6,America/Phoenix,EPA/NTAD layer
+1G4,K1G4,Grand Canyon West,Peach Springs,Arizona,NonHub,33982,35.986111,-113.816917,4816.7,America/Phoenix,EPA/NTAD layer
+PHX,KPHX,Phoenix Sky Harbor International,Phoenix,Arizona,Large,23880459,33.434278,-112.011583,1134.8,America/Phoenix,EPA/NTAD layer
+PRC,KPRC,Prescott Regional - Ernest A Love Field,Prescott,Arizona,NonHub,24583,34.654763,-112.419189,5045.2,America/Phoenix,EPA/NTAD layer
+TUS,KTUS,Tucson International,Tucson,Arizona,Small,1925544,32.11707,-110.941463,2643.0,America/Phoenix,EPA/NTAD layer
+NYL,KNYL,Yuma MCAS/Yuma International,Yuma,Arizona,NonHub,94364,32.656574,-114.605987,213.3,America/Phoenix,EPA/NTAD layer
+XNA,KXNA,Northwest Arkansas Ntl,Bentonville,Arkansas,Small,972880,36.281579,-94.307766,1288.2,America/Chicago,EPA/NTAD layer
+FSM,KFSM,Fort Smith Regional (Ebbing Field Angb),Fort Smith,Arkansas,NonHub,58615,35.336647,-94.366109,469.0,America/Chicago,EPA/NTAD layer
+LIT,KLIT,Bill and Hillary Clinton Ntl/Adams Field,Little Rock,Arkansas,Small,1097465,34.729441,-92.224777,266.0,America/Chicago,EPA/NTAD layer
+TXK,KTXK,Texarkana Regional-Webb Field,Texarkana,Arkansas,NonHub,41951,33.453716,-93.991031,389.7,America/Chicago,EPA/NTAD layer
+ACV,KACV,California Redwood Coast-Humboldt County,Arcata,California,NonHub,117972,40.977826,-124.108469,222.3,America/Los_Angeles,EPA/NTAD layer
+BFL,KBFL,Meadows Field,Bakersfield,California,NonHub,174891,35.433861,-119.057667,509.6,America/Los_Angeles,EPA/NTAD layer
+BIH,KBIH,Bishop,Bishop,California,NonHub,10007,37.373111,-118.363611,4124.3,America/Los_Angeles,EPA/NTAD layer
+BUR,KBUR,Bob Hope,Burbank,California,Medium,3132023,34.200694,-118.358667,778.0,America/Los_Angeles,EPA/NTAD layer
+FAT,KFAT,Fresno Yosemite International,Fresno,California,Small,1201789,36.776556,-119.718833,335.5,America/Los_Angeles,EPA/NTAD layer
+LGB,KLGB,Long Beach (Daugherty Field),Long Beach,California,Small,1837622,33.81793,-118.151891,60.4,America/Los_Angeles,EPA/NTAD layer
+LAX,KLAX,Los Angeles International,Los Angeles,California,Large,40956673,33.942496,-118.408049,127.8,America/Los_Angeles,EPA/NTAD layer
+MRY,KMRY,Monterey Regional,Monterey,California,NonHub,259773,36.586952,-121.842783,256.6,America/Los_Angeles,EPA/NTAD layer
+OAK,KOAK,Metro Oakland International,Oakland,California,Medium,5520778,37.721261,-122.221151,9.0,America/Los_Angeles,EPA/NTAD layer
+ONT,KONT,Ontario International,Ontario,California,Medium,3181161,34.056014,-117.601187,944.1,America/Los_Angeles,EPA/NTAD layer
+PSP,KPSP,Palm Springs International,Palm Springs,California,Small,1625320,33.82967,-116.506694,476.6,America/Los_Angeles,EPA/NTAD layer
+RDD,KRDD,Redding Regional,Redding,California,NonHub,87670,40.508985,-122.293385,505.0,America/Los_Angeles,EPA/NTAD layer
+SMF,KSMF,Sacramento International,Sacramento,California,Medium,6371895,38.695444,-121.590778,26.9,America/Los_Angeles,EPA/NTAD layer
+SBD,KSBD,San Bernardino International,San Bernardino,California,NonHub,27339,34.095361,-117.234889,1159.3,America/Los_Angeles,EPA/NTAD layer
+SAN,KSAN,San Diego International,San Diego,California,Large,12190166,32.733563,-117.189663,16.8,America/Los_Angeles,EPA/NTAD layer
+SFO,KSFO,San Francisco International,San Francisco International Airport,California,Large,24191133,37.618806,-122.375417,13.1,America/Los_Angeles,EPA/NTAD layer
+SJC,KSJC,Norman Y Mineta San Jose International,San Jose,California,Medium,5958852,37.362995,-121.928621,62.2,America/Los_Angeles,EPA/NTAD layer
+SBP,KSBP,San Luis Obispo County Regional,San Luis Obispo,California,NonHub,324925,35.237273,-120.642603,212.3,America/Los_Angeles,EPA/NTAD layer
+SNA,KSNA,John Wayne/Orange County,Santa Ana,California,Medium,5706306,33.675662,-117.868233,55.9,America/Los_Angeles,EPA/NTAD layer
+SBA,KSBA,Santa Barbara Municipal,Santa Barbara,California,Small,638800,34.426192,-119.841493,13.5,America/Los_Angeles,EPA/NTAD layer
+SMX,KSMX,Santa Maria Public/Capt G Allan Hancock Field,Santa Maria,California,NonHub,14409,34.899944,-120.458083,261.2,America/Los_Angeles,EPA/NTAD layer
+STS,KSTS,Charles M Schulz - Sonoma County,Santa Rosa,California,NonHub,318196,38.509694,-122.812889,128.7,America/Los_Angeles,EPA/NTAD layer
+SCK,KSCK,Stockton Metro,Stockton,California,NonHub,67688,37.894412,-121.238744,32.6,America/Los_Angeles,EPA/NTAD layer
+ALS,KALS,San Luis Valley Regional/Bergman Field,Alamosa,Colorado,NonHub,11319,37.435125,-105.867875,7539.8,America/Denver,EPA/NTAD layer
+ASE,KASE,Aspen-Pitkin County/Sardy Field,Aspen,Colorado,NonHub,309411,39.221878,-106.868233,7837.9,America/Denver,EPA/NTAD layer
+COS,KCOS,City of Colorado Springs Municipal,Colorado Springs,Colorado,Small,1192117,38.805817,-104.700776,6187.0,America/Denver,EPA/NTAD layer
+DEN,KDEN,Denver International,Denver,Colorado,Large,37863966,39.861667,-104.673167,5433.8,America/Denver,EPA/NTAD layer
+DRO,KDRO,Durango-La Plata County,Durango,Colorado,NonHub,217357,37.151528,-107.753778,6689.4,America/Denver,EPA/NTAD layer
+EGE,KEGE,Eagle County Regional,Eagle,Colorado,NonHub,226937,39.64275,-106.915944,6547.4,America/Denver,EPA/NTAD layer
+GJT,KGJT,Grand Junction Regional,Grand Junction,Colorado,NonHub,243788,39.121499,-108.525486,4861.4,America/Denver,EPA/NTAD layer
+GUC,KGUC,Gunnison-Crested Butte Regional,Gunnison,Colorado,NonHub,49588,38.534333,-106.93175,7679.6,America/Denver,EPA/NTAD layer
+HDN,KHDN,Yampa Valley,Hayden,Colorado,NonHub,206211,40.481194,-107.217667,6606.3,America/Denver,EPA/NTAD layer
+MTJ,KMTJ,Montrose Regional,Montrose,Colorado,NonHub,244266,38.509806,-107.89425,5758.5,America/Denver,EPA/NTAD layer
+TEX,KTEX,Telluride Regional,Telluride,Colorado,NonHub,10826,37.953806,-107.90875,9069.7,America/Denver,EPA/NTAD layer
+HVN,KHVN,Tweed/New Haven,New Haven,Connecticut,Small,490246,41.263725,-72.887729,12.6,America/New_York,EPA/NTAD layer
+BDL,KBDL,Bradley International,Windsor Locks,Connecticut,Medium,3122212,41.939032,-72.684316,173.3,America/New_York,EPA/NTAD layer
+ILG,KILG,New Castle,Wilmington,Delaware,NonHub,133361,39.67871,-75.606635,79.9,America/New_York,EPA/NTAD layer
+PIE,KPIE,St Pete-Clearwater International,Clearwater,Florida,Small,1246317,27.908634,-82.68651,10.7,America/New_York,EPA/NTAD layer
+DAB,KDAB,Daytona Beach International,Daytona Beach,Florida,NonHub,348077,29.179909,-81.058042,34.2,America/New_York,EPA/NTAD layer
+FLL,KFLL,Fort Lauderdale/Hollywood International,Fort Lauderdale,Florida,Large,17063063,26.071667,-80.149694,65.0,America/New_York,EPA/NTAD layer
+FXE,KFXE,Fort Lauderdale Exec,Fort Lauderdale,Florida,NonHub,10580,26.197279,-80.170706,13.4,America/New_York,EPA/NTAD layer
+RSW,KRSW,Southwest Florida International,Fort Myers,Florida,Medium,4963261,26.536164,-81.755155,29.9,America/New_York,EPA/NTAD layer
+GNV,KGNV,Gainesville Regional,Gainesville,Florida,NonHub,273363,29.690056,-82.271778,151.4,America/New_York,EPA/NTAD layer
+JAX,KJAX,Jacksonville International,Jacksonville,Florida,Medium,3619735,30.494046,-81.687847,29.6,America/New_York,EPA/NTAD layer
+EYW,KEYW,Key West International,Key West,Florida,Small,675319,24.55612,-81.759956,3.4,America/New_York,EPA/NTAD layer
+MLB,KMLB,Melbourne Orlando International,Melbourne,Florida,NonHub,363837,28.10275,-80.64525,33.3,America/New_York,EPA/NTAD layer
+MIA,KMIA,Miami International,Miami,Florida,Large,24716910,25.795361,-80.290116,9.3,America/New_York,EPA/NTAD layer
+MCO,KMCO,Orlando International,Orlando,Florida,Large,28033187,28.429389,-81.309,96.4,America/New_York,EPA/NTAD layer
+ECP,KECP,Northwest Florida Beaches International,Panama City,Florida,Small,816640,30.358241,-85.795602,68.8,America/Chicago,EPA/NTAD layer
+PNS,KPNS,Pensacola International,Pensacola,Florida,Small,1365974,30.473417,-87.186611,120.9,America/Chicago,EPA/NTAD layer
+PGD,KPGD,Punta Gorda,Punta Gorda,Florida,Small,949732,26.918592,-81.990886,25.5,America/New_York,EPA/NTAD layer
+SFB,KSFB,Orlando Sanford International,Sanford,Florida,Small,1446878,28.777178,-81.234914,54.8,America/New_York,EPA/NTAD layer
+SRQ,KSRQ,Sarasota/Bradenton International,Sarasota,Florida,Small,2144719,27.395444,-82.554389,29.9,America/New_York,EPA/NTAD layer
+TLH,KTLH,Tallahassee International,Tallahassee,Florida,NonHub,416488,30.396754,-84.350869,83.1,America/New_York,EPA/NTAD layer
+TPA,KTPA,Tampa International,Tampa,Florida,Large,11677597,27.975469,-82.533248,26.5,America/New_York,EPA/NTAD layer
+VPS,KVPS,Eglin AFB/Destin-Ft Walton Beach,Valparaiso,Florida,Small,1116717,30.483219,-86.526044,84.0,America/Chicago,EPA/NTAD layer
+VRB,KVRB,Vero Beach Regional,Vero Beach,Florida,NonHub,42323,27.655555,-80.417954,23.7,America/New_York,EPA/NTAD layer
+PBI,KPBI,Palm Beach International,West Palm Beach,Florida,Medium,3815717,26.683162,-80.095592,19.6,America/New_York,EPA/NTAD layer
+ABY,KABY,Southwest Georgia Regional,Albany,Georgia,NonHub,30025,31.53553,-84.194483,196.1,America/New_York,EPA/NTAD layer
+ATL,KATL,Hartsfield - Jackson Atlanta International,Atlanta,Georgia,Large,50950068,33.6367,-84.427864,1026.2,America/New_York,EPA/NTAD layer
+AGS,KAGS,Augusta Regional at Bush Field,Augusta,Georgia,NonHub,280553,33.369954,-81.964498,145.7,America/New_York,EPA/NTAD layer
+BQK,KBQK,Brunswick Golden Isles,Brunswick,Georgia,NonHub,33832,31.259035,-81.466316,25.6,America/New_York,EPA/NTAD layer
+CSG,KCSG,Columbus,Columbus,Georgia,NonHub,65701,32.516328,-84.93887,397.7,America/New_York,EPA/NTAD layer
+MCN,KMCN,Middle Georgia Regional,Macon,Georgia,NonHub,15832,32.692833,-83.649222,354.2,America/New_York,EPA/NTAD layer
+SAV,KSAV,Savannah/Hilton Head International,Savannah,Georgia,Small,1909558,32.127583,-81.202139,50.2,America/New_York,EPA/NTAD layer
+VLD,KVLD,Valdosta Regional,Valdosta,Georgia,NonHub,42160,30.781464,-83.275972,203.1,America/New_York,EPA/NTAD layer
+ITO,PHTO,Hilo International,Hilo,Hawaii,Small,684175,19.720263,-155.04847,37.6,Pacific/Honolulu,EPA/NTAD layer
+HNL,PHNL,Daniel K Inouye International,Honolulu,Hawaii,Large,10149761,21.317825,-157.92025,13.5,Pacific/Honolulu,EPA/NTAD layer
+OGG,PHOG,Kahului,Kahului,Hawaii,Medium,3745866,20.898649,-156.430459,55.4,Pacific/Honolulu,EPA/NTAD layer
+KOA,PHKO,Ellison Onizuka Kona International at Keahole,Kailua Kona,Hawaii,Small,2097042,19.738765,-156.045631,50.5,Pacific/Honolulu,EPA/NTAD layer
+MKK,PHMK,Molokai,Kaunakakai,Hawaii,NonHub,85341,21.152886,-157.096256,453.9,Pacific/Honolulu,EPA/NTAD layer
+LNY,PHNY,Lanai,Lanai City,Hawaii,NonHub,34430,20.785611,-156.951418,1308.1,Pacific/Honolulu,EPA/NTAD layer
+LIH,PHLI,Lihue,Lihue,Hawaii,Small,1814359,21.975983,-159.338958,152.4,Pacific/Honolulu,EPA/NTAD layer
+PIH,KPIH,Pocatello Regional,Arbon Valley,Idaho,NonHub,17504,42.909793,-112.595919,4451.9,America/Denver,EPA/NTAD layer
+BOI,KBOI,Boise Air Trml/Gowen Field,Boise,Idaho,Medium,2369164,43.564361,-116.222861,2871.7,America/Boise,EPA/NTAD layer
+SUN,KSUN,Friedman Memorial,Hailey,Idaho,NonHub,109349,43.503781,-114.295558,5319.5,America/Denver,EPA/NTAD layer
+IDA,KIDA,Idaho Falls Regional,Idaho Falls,Idaho,NonHub,270140,43.513673,-112.07082,4743.7,America/Boise,EPA/NTAD layer
+LWS,KLWS,Lewiston/Nez Perce County,Lewiston,Idaho,NonHub,36761,46.374499,-117.015396,1442.1,America/Los_Angeles,EPA/NTAD layer
+TWF,KTWF,Joslin Field/Magic Valley Regional,Twin Falls,Idaho,NonHub,19871,42.481809,-114.487736,4153.4,America/Boise,EPA/NTAD layer
+BLV,KBLV,Scott AFB/Midamerica St Louis,Belleville,Illinois,NonHub,147421,38.545173,-89.835186,459.1,America/Chicago,EPA/NTAD layer
+BMI,KBMI,Central Il Regional/Bloomington-Normal,Bloomington-Normal Airport,Illinois,NonHub,164672,40.477111,-88.915917,871.4,America/Chicago,EPA/NTAD layer
+MDW,KMDW,Chicago Midway International,Chicago,Illinois,Large,10659460,41.785643,-87.752729,619.8,America/Chicago,EPA/NTAD layer
+ORD,KORD,Chicago O'Hare International,Chicago,Illinois,Large,35843091,41.97694,-87.90815,680.0,America/Chicago,EPA/NTAD layer
+DEC,KDEC,Decatur,Decatur,Illinois,NonHub,11216,39.834562,-88.865689,681.9,America/Chicago,EPA/NTAD layer
+MWA,KMWA,Veterans Airport of Southern Illinois,Marion,Illinois,NonHub,10558,37.754972,-89.011083,471.7,America/Chicago,EPA/NTAD layer
+MLI,KMLI,Quad Cities International,Moline,Illinois,NonHub,272481,41.448209,-90.50777,589.6,America/Chicago,EPA/NTAD layer
+PIA,KPIA,General Downing - Peoria International,Peoria,Illinois,NonHub,315482,40.664194,-89.69325,660.7,America/Chicago,EPA/NTAD layer
+RFD,KRFD,Chicago/Rockford International,Rockford,Illinois,NonHub,120494,42.195361,-89.097222,742.0,America/Chicago,EPA/NTAD layer
+CMI,KCMI,University of Illinois/Willard,Savoy,Illinois,NonHub,70184,40.038561,-88.276539,754.9,America/Chicago,EPA/NTAD layer
+SPI,KSPI,Abraham Lincoln Capital,Springfield,Illinois,NonHub,50513,39.844611,-89.677556,597.9,America/Chicago,EPA/NTAD layer
+EVV,KEVV,Evansville Regional,Evansville,Indiana,NonHub,165186,38.040804,-87.528494,421.7,America/Chicago,EPA/NTAD layer
+FWA,KFWA,Fort Wayne International,Fort Wayne,Indiana,NonHub,392876,40.978472,-85.195167,814.5,America/New_York,EPA/NTAD layer
+IND,KIND,Indianapolis International,Indianapolis,Indiana,Medium,4788333,39.717306,-86.294639,796.2,America/New_York,EPA/NTAD layer
+SBN,KSBN,South Bend International,South Bend,Indiana,NonHub,411369,41.708224,-86.317337,798.4,America/Indiana/Indianapolis,EPA/NTAD layer
+CID,KCID,The Eastern Iowa,Cedar Rapids,Iowa,Small,691084,41.884694,-91.710806,869.3,America/Chicago,EPA/NTAD layer
+DSM,KDSM,Des Moines International,Des Moines,Iowa,Small,1519256,41.533973,-93.663072,957.9,America/Chicago,EPA/NTAD layer
+DBQ,KDBQ,Dubuque Regional,Dubuque,Iowa,NonHub,16474,42.402,-90.709472,1076.4,America/Chicago,EPA/NTAD layer
+SUX,KSUX,Sioux Gateway/Brig General Bud Day Field,Sioux City,Iowa,NonHub,27099,42.401306,-96.384417,1098.5,America/Chicago,EPA/NTAD layer
+ALO,KALO,Waterloo Regional,Waterloo,Iowa,NonHub,12885,42.558449,-92.401023,873.0,America/Chicago,EPA/NTAD layer
+GCK,KGCK,Garden City Regional,Garden City,Kansas,NonHub,27856,37.927528,-100.724417,2890.8,America/Chicago,EPA/NTAD layer
+HYS,KHYS,Hays Regional,Hays,Kansas,NonHub,10038,38.842222,-99.273167,1999.1,America/Chicago,EPA/NTAD layer
+MHK,KMHK,Manhattan Regional,Manhattan,Kansas,NonHub,51412,39.141417,-96.671556,1066.1,America/Chicago,EPA/NTAD layer
+SLN,KSLN,Salina Regional,Salina,Kansas,NonHub,15080,38.790611,-97.652222,1288.0,America/Chicago,EPA/NTAD layer
+ICT,KICT,Wichita Dwight D Eisenhower Ntl,Wichita,Kansas,Small,843271,37.649952,-97.433043,1332.6,America/Chicago,EPA/NTAD layer
+CVG,KCVG,Cincinnati/Northern Kentucky International,Hebron,Kentucky,Medium,4287722,39.048837,-84.667821,896.1,America/New_York,EPA/NTAD layer
+LEX,KLEX,Blue Grass,Lexington,Kentucky,Small,665656,38.036742,-84.608617,979.5,America/New_York,EPA/NTAD layer
+SDF,KSDF,Louisville Muhammad Ali International,Louisville,Kentucky,Small,2268006,38.174085,-85.736494,500.8,America/Kentucky/Louisville,EPA/NTAD layer
+OWB,KOWB,Owensboro/Daviess County Regional,Owensboro,Kentucky,NonHub,10822,37.738834,-87.166829,407.3,America/Chicago,EPA/NTAD layer
+PAH,KPAH,Barkley Regional,Paducah,Kentucky,NonHub,13057,37.060288,-88.772959,410.4,America/Chicago,EPA/NTAD layer
+AEX,KAEX,Alexandria International,Alexandria,Louisiana,NonHub,176351,31.327372,-92.548556,88.1,America/Chicago,EPA/NTAD layer
+BTR,KBTR,"Baton Rouge Metro, Ryan Field",Baton Rouge,Louisiana,NonHub,377665,30.532917,-91.149889,69.7,America/Chicago,EPA/NTAD layer
+MSY,KMSY,Louis Armstrong New Orleans International,Kenner,Louisiana,Medium,6309199,29.993272,-90.259028,3.0,America/Chicago,EPA/NTAD layer
+LFT,KLFT,Lafayette Regional/Paul Fournet Field,Lafayette,Louisiana,NonHub,229831,30.205027,-91.987754,40.9,America/Chicago,EPA/NTAD layer
+LCH,KLCH,Lake Charles Regional,Lake Charles,Louisiana,NonHub,82425,30.126094,-93.223413,14.5,America/Chicago,EPA/NTAD layer
+MLU,KMLU,Monroe Regional,Monroe,Louisiana,NonHub,96964,32.510556,-92.036134,78.9,America/Chicago,EPA/NTAD layer
+SHV,KSHV,Shreveport Regional,Shreveport,Louisiana,NonHub,308925,32.446515,-93.82604,257.6,America/Chicago,EPA/NTAD layer
+BGR,KBGR,Bangor International,Bangor,Maine,NonHub,357290,44.807444,-68.828139,192.1,America/New_York,EPA/NTAD layer
+BHB,KBHB,Hancock County/Bar Harbor,Bar Harbor,Maine,NonHub,10470,44.449705,-68.36149,83.2,America/New_York,EPA/NTAD layer
+PWM,KPWM,Portland International Jetport,Portland,Maine,Small,1114696,43.645643,-70.308616,75.7,America/New_York,EPA/NTAD layer
+PQI,KPQI,Presque Isle International,Presque Isle,Maine,NonHub,19269,46.688964,-68.044791,534.0,America/New_York,EPA/NTAD layer
+BWI,KBWI,Baltimore/Washington International Thurgood Marshall,Glen Burnie,Maryland,Large,12849659,39.175728,-76.668991,143.4,America/New_York,EPA/NTAD layer
+HGR,KHGR,Hagerstown Regional/Richard A Henson Field,Hagerstown,Maryland,NonHub,32331,39.7085,-77.7265,703.1,America/New_York,EPA/NTAD layer
+SBY,KSBY,Salisbury-Ocean City Wicomico Regional,Salisbury,Maryland,NonHub,52236,38.340189,-75.509478,52.5,America/New_York,EPA/NTAD layer
+BOS,KBOS,General Edward Lawrence Logan International,Boston,Massachusetts,Large,19962614,42.362944,-71.006389,19.1,America/New_York,EPA/NTAD layer
+HYA,KHYA,Cape Cod Gateway,Hyannis,Massachusetts,NonHub,17465,41.669337,-70.280359,54.1,America/New_York,EPA/NTAD layer
+ACK,KACK,Nantucket Memorial,Nantucket,Massachusetts,NonHub,137664,41.253299,-70.060511,46.8,America/New_York,EPA/NTAD layer
+MVY,KMVY,Martha's Vineyard,Vineyard Haven,Massachusetts,NonHub,83603,41.393417,-70.613874,66.9,America/New_York,EPA/NTAD layer
+ORH,KORH,Worcester Regional,Worcester,Massachusetts,NonHub,104747,42.267139,-71.875611,1009.0,America/New_York,EPA/NTAD layer
+LAN,KLAN,Capital Region International,Clinton (Township of),Michigan,NonHub,106939,42.778647,-84.586206,860.5,America/Detroit,EPA/NTAD layer
+DTW,KDTW,Detroit Metro Wayne County,Detroit,Michigan,Large,15378559,42.212431,-83.353393,645.2,America/New_York,EPA/NTAD layer
+ESC,KESC,Delta County,Escanaba,Michigan,NonHub,15659,45.722674,-87.093716,609.1,America/New_York,EPA/NTAD layer
+FNT,KFNT,Bishop International,Flint,Michigan,NonHub,281903,42.965464,-83.744738,782.1,America/New_York,EPA/NTAD layer
+GRR,KGRR,Gerald R Ford International,Grand Rapids,Michigan,Small,1899740,42.880833,-85.522806,793.6,America/New_York,EPA/NTAD layer
+SAW,KSAW,Marquette/Sawyer Regional,Gwinn,Michigan,NonHub,42660,46.349158,-87.396372,1204.5,America/New_York,EPA/NTAD layer
+CMX,KCMX,Houghton County Memorial,Hancock,Michigan,NonHub,23355,47.168417,-88.489069,1095.1,America/New_York,EPA/NTAD layer
+IMT,KIMT,Ford,Iron Mountain,Michigan,NonHub,17961,45.818356,-88.114544,1182.0,America/Chicago,EPA/NTAD layer
+AZO,KAZO,Kalamazoo/Battle Creek International,Kalamazoo,Michigan,NonHub,87626,42.234389,-85.551556,873.9,America/Detroit,EPA/NTAD layer
+PLN,KPLN,Pellston Regional/Emmet County,Pellston,Michigan,NonHub,22261,45.570917,-84.796722,720.6,America/Detroit,EPA/NTAD layer
+MBS,KMBS,MBS International,Saginaw,Michigan,NonHub,93545,43.532927,-84.079636,668.2,America/New_York,EPA/NTAD layer
+CIU,KCIU,Chippewa County International,Sault Ste. Marie,Michigan,NonHub,22166,46.250752,-84.472384,799.3,America/New_York,EPA/NTAD layer
+TVC,KTVC,Cherry Capital,Traverse City,Michigan,NonHub,347763,44.741579,-85.58187,623.9,America/New_York,EPA/NTAD layer
+BJI,KBJI,Bemidji Regional,Bemidji,Minnesota,NonHub,25179,47.510722,-94.934722,1391.4,America/Chicago,EPA/NTAD layer
+BRD,KBRD,Brainerd Lakes Regional,Brainerd,Minnesota,NonHub,16218,46.404222,-94.133806,1232.2,America/Chicago,EPA/NTAD layer
+DLH,KDLH,Duluth International,Duluth,Minnesota,NonHub,128109,46.84207,-92.193237,1427.8,America/Chicago,EPA/NTAD layer
+HIB,KHIB,Range Regional,Hibbing,Minnesota,NonHub,11775,47.386575,-92.838978,1353.7,America/Chicago,EPA/NTAD layer
+INL,KINL,Falls International/Einarson Field,International Falls,Minnesota,NonHub,13277,48.565588,-93.402179,1184.4,America/Chicago,EPA/NTAD layer
+MSP,KMSP,Minneapolis-St Paul International/Wold-Chamberlain,Minneapolis,Minnesota,Large,17019095,44.881972,-93.221778,841.8,America/Chicago,EPA/NTAD layer
+RST,KRST,Rochester International,Rochester,Minnesota,NonHub,93487,43.908278,-92.500028,1317.4,America/Chicago,EPA/NTAD layer
+STC,KSTC,St. Cloud Regional,St. Cloud,Minnesota,NonHub,19554,45.546222,-94.059389,1030.5,America/Chicago,EPA/NTAD layer
+GTR,KGTR,Golden Triangle Regional,Columbus,Mississippi,NonHub,42509,33.448278,-88.591389,264.0,America/Chicago,EPA/NTAD layer
+GPT,KGPT,Gulfport-Biloxi International,Gulfport,Mississippi,NonHub,376976,30.407269,-89.070096,28.0,America/Chicago,EPA/NTAD layer
+JAN,KJAN,Jackson-Medgar Wiley Evers International,Jackson,Mississippi,Small,628321,32.311167,-90.075889,346.4,America/Chicago,EPA/NTAD layer
+MEI,KMEI,Key Field,Meridian,Mississippi,NonHub,15513,32.332862,-88.751572,297.8,America/Chicago,EPA/NTAD layer
+PIB,KPIB,Hattiesburg/Laurel Regional,Moselle,Mississippi,NonHub,13002,31.467146,-89.337058,297.6,America/Chicago,EPA/NTAD layer
+TUP,KTUP,Tupelo Regional,Tupelo,Mississippi,NonHub,13526,34.269,-88.769889,346.5,America/Chicago,EPA/NTAD layer
+COU,KCOU,Columbia Regional,Columbia,Missouri,NonHub,97779,38.817736,-92.217792,889.4,America/Chicago,EPA/NTAD layer
+TBN,KTBN,Waynesville-St Robert Regional Forney Field,Fort Leonard Wood (U.S. Army),Missouri,NonHub,11853,37.741639,-92.140722,1159.5,America/Chicago,EPA/NTAD layer
+JLN,KJLN,Joplin Regional,Joplin,Missouri,NonHub,14420,37.153167,-94.498807,977.9,America/Chicago,EPA/NTAD layer
+MCI,KMCI,Kansas City International,Kansas City,Missouri,Medium,5654068,39.297611,-94.713889,1026.9,America/Chicago,EPA/NTAD layer
+SGF,KSGF,Springfield-Branson Ntl,Springfield,Missouri,Small,632699,37.245661,-93.388627,1268.3,America/Chicago,EPA/NTAD layer
+STL,KSTL,St Louis Lambert International,St. Louis,Missouri,Medium,7307544,38.748698,-90.370026,617.3,America/Chicago,EPA/NTAD layer
+BIL,KBIL,Billings Logan International,Billings,Montana,NonHub,428868,45.807849,-108.543544,3662.3,America/Denver,EPA/NTAD layer
+BZN,KBZN,Bozeman Yellowstone International,Bozeman,Montana,Small,1230046,45.777236,-111.15026,4473.4,America/Denver,EPA/NTAD layer
+BTM,KBTM,Bert Mooney,Butte,Montana,NonHub,16027,45.954806,-112.497472,5550.5,America/Denver,EPA/NTAD layer
+GTF,KGTF,Great Falls International,Great Falls,Montana,NonHub,177290,47.482299,-111.370279,3680.0,America/Denver,EPA/NTAD layer
+HLN,KHLN,Helena Regional,Helena,Montana,NonHub,88319,46.606722,-111.983278,3877.3,America/Denver,EPA/NTAD layer
+GPI,KGPI,Glacier Park International,Kalispell,Montana,NonHub,456284,48.3105,-114.256,2976.8,America/Denver,EPA/NTAD layer
+MSO,KMSO,Missoula Montana,Missoula,Montana,NonHub,458416,46.916306,-114.090556,3205.6,America/Denver,EPA/NTAD layer
+GRI,KGRI,Central Nebraska Regional,Grand Island,Nebraska,NonHub,65092,40.967543,-98.309639,1847.1,America/Chicago,EPA/NTAD layer
+EAR,KEAR,Kearney Regional,Kearney,Nebraska,NonHub,14684,40.727041,-99.00677,2131.8,America/Chicago,EPA/NTAD layer
+LNK,KLNK,Lincoln,Lincoln,Nebraska,NonHub,131882,40.850891,-96.759121,1218.7,America/Chicago,EPA/NTAD layer
+LBF,KLBF,North Platte Regional/Lee Bird Field,North Platte,Nebraska,NonHub,14371,41.126213,-100.683653,2777.0,America/Chicago,EPA/NTAD layer
+OMA,KOMA,Eppley Airfield,Omaha,Nebraska,Medium,2464416,41.303167,-95.894056,984.5,America/Chicago,EPA/NTAD layer
+BFF,KBFF,Western Nebraska Regional/William B Heilig Field,Scottsbluff,Nebraska,NonHub,12052,41.874028,-103.595639,3967.3,America/Denver,EPA/NTAD layer
+BVU,KBVU,Boulder City Municipal,Boulder City,Nevada,NonHub,49841,35.947308,-114.861084,2203.1,America/Los_Angeles,EPA/NTAD layer
+EKO,KEKO,Elko Regional,Elko,Nevada,NonHub,10723,40.824999,-115.791337,5139.8,America/Los_Angeles,EPA/NTAD layer
+LAS,KLAS,Harry Reid International,Las Vegas,Nevada,Large,27896039,36.080343,-115.152449,2183.1,America/Los_Angeles,EPA/NTAD layer
+RNO,KRNO,Reno/Tahoe International,Reno,Nevada,Small,2251815,39.499111,-119.768111,4414.9,America/Los_Angeles,EPA/NTAD layer
+LEB,KLEB,Lebanon Municipal,Lebanon,New Hampshire,NonHub,10861,43.626111,-72.304194,603.3,America/New_York,EPA/NTAD layer
+MHT,KMHT,Manchester Boston Regional,Manchester,New Hampshire,Small,645148,42.932806,-71.43575,266.4,America/New_York,EPA/NTAD layer
+PSM,KPSM,Portsmouth International at Pease,Portsmouth,New Hampshire,NonHub,57438,43.077944,-70.823278,100.4,America/New_York,EPA/NTAD layer
+ACY,KACY,Atlantic City International,Atlantic City,New Jersey,NonHub,437812,39.457576,-74.577155,74.8,America/New_York,EPA/NTAD layer
+EWR,KEWR,Newark Liberty International,Newark,New Jersey,Large,24575292,40.692481,-74.168688,17.5,America/New_York,EPA/NTAD layer
+TTN,KTTN,Trenton Mercer,Trenton,New Jersey,NonHub,326249,40.276694,-74.813472,212.6,America/New_York,EPA/NTAD layer
+ABQ,KABQ,Albuquerque International Sunport,Albuquerque,New Mexico,Medium,2605163,35.038932,-106.608262,5354.9,America/Denver,EPA/NTAD layer
+CVN,KCVN,Clovis Regional,Clovis,New Mexico,NonHub,13623,34.42659,-103.07758,4215.8,America/Denver,EPA/NTAD layer
+HOB,KHOB,Lea County Regional,Hobbs,New Mexico,NonHub,22187,32.687349,-103.217529,3660.7,America/Denver,EPA/NTAD layer
+ROW,KROW,Roswell Air Center,Roswell,New Mexico,NonHub,44943,33.299878,-104.529403,3671.0,America/Denver,EPA/NTAD layer
+SAF,KSAF,Santa Fe Regional,Santa Fe,New Mexico,NonHub,140245,35.617111,-106.089417,6348.7,America/Denver,EPA/NTAD layer
+ALB,KALB,Albany International,Albany,New York,Small,1376492,42.749116,-73.80198,284.8,America/New_York,EPA/NTAD layer
+BGM,KBGM,Greater Binghamton/Edwin A Link Field,Binghamton,New York,NonHub,36643,42.208444,-75.979611,1635.6,America/New_York,EPA/NTAD layer
+BUF,KBUF,Buffalo Niagara International,Buffalo,New York,Small,2291964,42.940427,-78.73057,726.8,America/New_York,EPA/NTAD layer
+ELM,KELM,Elmira/Corning Regional,Elmira,New York,NonHub,85034,42.159855,-76.891748,955.1,America/New_York,EPA/NTAD layer
+ISP,KISP,Long Island MacArthur,Islip,New York,Small,641413,40.796136,-73.100665,98.7,America/New_York,EPA/NTAD layer
+ITH,KITH,Ithaca Tompkins International,Ithaca,New York,NonHub,60848,42.491361,-76.458722,1099.0,America/New_York,EPA/NTAD layer
+JFK,KJFK,John F Kennedy International,New York,New York,Large,30804261,40.639928,-73.778692,13.0,America/New_York,EPA/NTAD layer
+LGA,KLGA,Laguardia,New York,New York,Large,16173072,40.777242,-73.872606,20.7,America/New_York,EPA/NTAD layer
+SWF,KSWF,New York Stewart International,Newburgh,New York,NonHub,129604,41.504111,-74.104833,490.7,America/New_York,EPA/NTAD layer
+IAG,KIAG,Niagara Falls International,Niagara Falls,New York,NonHub,52616,43.108414,-78.946196,592.3,America/New_York,EPA/NTAD layer
+PBG,KPBG,Plattsburgh International,Plattsburgh,New York,NonHub,72150,44.650944,-73.468139,234.2,America/New_York,EPA/NTAD layer
+ROC,KROC,Frederick Douglass/Greater Rochester International,Rochester,New York,Small,1325336,43.119144,-77.671869,558.9,America/New_York,EPA/NTAD layer
+SYR,KSYR,Syracuse Hancock International,Syracuse,New York,Small,1412838,43.111181,-76.106321,421.1,America/New_York,EPA/NTAD layer
+ART,KART,Watertown International,Watertown,New York,NonHub,21524,43.991833,-76.019417,330.8,America/New_York,EPA/NTAD layer
+HPN,KHPN,Westchester County,White Plains,New York,Small,1156329,41.066953,-73.707566,439.0,America/New_York,EPA/NTAD layer
+AVL,KAVL,Asheville Regional,Asheville,North Carolina,Small,1125935,35.436113,-82.542047,2163.9,America/New_York,EPA/NTAD layer
+CLT,KCLT,Charlotte/Douglas International,Charlotte,North Carolina,Large,25896201,35.213187,-80.951379,747.9,America/New_York,EPA/NTAD layer
+JQF,KJQF,Concord-Padgett Regional,Concord,North Carolina,NonHub,119069,35.38777,-80.709132,704.2,America/New_York,EPA/NTAD layer
+FAY,KFAY,Fayetteville Regional/Grannis Field,Fayetteville,North Carolina,NonHub,167572,34.991211,-78.880274,189.4,America/New_York,EPA/NTAD layer
+GSO,KGSO,Piedmont Triad International,Greensboro,North Carolina,Small,903742,36.101327,-79.941123,925.5,America/New_York,EPA/NTAD layer
+PGV,KPGV,Pitt-Greenville,Greenville,North Carolina,NonHub,34824,35.635694,-77.384083,26.4,America/New_York,EPA/NTAD layer
+OAJ,KOAJ,Albert J Ellis,Jacksonville,North Carolina,NonHub,133839,34.829167,-77.612139,92.9,America/New_York,EPA/NTAD layer
+EWN,KEWN,Coastal Carolina Regional,New Bern,North Carolina,NonHub,59159,35.072854,-77.04302,17.9,America/New_York,EPA/NTAD layer
+RDU,KRDU,Raleigh-Durham International,Raleigh,North Carolina,Medium,7118995,35.877639,-78.787472,435.2,America/New_York,EPA/NTAD layer
+ILM,KILM,Wilmington International,Wilmington,North Carolina,Small,655857,34.271139,-77.902889,31.7,America/New_York,EPA/NTAD layer
+BIS,KBIS,Bismarck Municipal,Bismarck,North Dakota,NonHub,258780,46.772734,-100.745738,1661.3,America/Chicago,EPA/NTAD layer
+DIK,KDIK,Dickinson/Theodore Roosevelt Regional,Dickinson,North Dakota,NonHub,24123,46.800474,-102.804435,2592.1,America/Denver,EPA/NTAD layer
+FAR,KFAR,Hector International,Fargo,North Dakota,Small,522976,46.920639,-96.81575,901.3,America/Chicago,EPA/NTAD layer
+GFK,KGFK,Grand Forks International,Grand Forks,North Dakota,NonHub,93877,47.947868,-97.175692,845.1,America/Chicago,EPA/NTAD layer
+JMS,KJMS,Jamestown Regional,Jamestown,North Dakota,NonHub,10590,46.929722,-98.678194,1499.9,America/Chicago,EPA/NTAD layer
+MOT,KMOT,Minot International,Minot,North Dakota,NonHub,146862,48.257639,-101.278028,1715.7,America/Chicago,EPA/NTAD layer
+XWA,KXWA,Williston Basin International,Williston,North Dakota,NonHub,82258,48.259784,-103.750557,2356.0,America/Chicago,opened 2019 - use OSM/FAA ADIP
+CAK,KCAK,Akron-Canton Regional,Akron,Ohio,NonHub,343980,40.915056,-81.443639,1225.5,America/New_York,EPA/NTAD layer
+CLE,KCLE,Cleveland-Hopkins International,Cleveland,Ohio,Medium,4803808,41.409407,-81.854691,799.5,America/New_York,EPA/NTAD layer
+CMH,KCMH,John Glenn Columbus International,Columbus,Ohio,Medium,4095181,39.996947,-82.892159,815.0,America/New_York,EPA/NTAD layer
+LCK,KLCK,Rickenbacker International,Columbus,Ohio,NonHub,149363,39.813787,-82.927814,743.9,America/New_York,EPA/NTAD layer
+DAY,KDAY,James M Cox Dayton International,Dayton,Ohio,Small,594174,39.902252,-84.219412,1009.1,America/New_York,EPA/NTAD layer
+TOL,KTOL,Eugene F Kranz Toledo Express,Toledo,Ohio,NonHub,70339,41.586817,-83.807827,683.9,America/New_York,EPA/NTAD layer
+LAW,KLAW,Lawton-Fort Sill Regional,Lawton,Oklahoma,NonHub,45716,34.567714,-98.416637,1110.3,America/Chicago,EPA/NTAD layer
+OKC,KOKC,Will Rogers World,Oklahoma City,Oklahoma,Small,2135106,35.393073,-97.600766,1295.5,America/Chicago,EPA/NTAD layer
+SWO,KSWO,Stillwater Regional,Stillwater,Oklahoma,NonHub,35358,36.161389,-97.085893,1000.3,America/Chicago,EPA/NTAD layer
+TUL,KTUL,Tulsa International,Tulsa,Oklahoma,Small,1571600,36.198393,-95.888105,677.8,America/Chicago,EPA/NTAD layer
+EUG,KEUG,Mahlon Sweet Field,Eugene,Oregon,Small,841919,44.124583,-123.211972,373.7,America/Los_Angeles,EPA/NTAD layer
+MFR,KMFR,Rogue Valley International - Medford,Medford,Oregon,Small,478121,42.374965,-122.873288,1335.3,America/Los_Angeles,EPA/NTAD layer
+OTH,KOTH,Southwest Oregon Regional,North Bend,Oregon,NonHub,19590,43.416944,-124.247028,17.4,America/Los_Angeles,EPA/NTAD layer
+PDX,KPDX,Portland International,Portland,Oregon,Medium,8123036,45.588709,-122.596869,30.8,America/Los_Angeles,EPA/NTAD layer
+RDM,KRDM,Roberts Field,Redmond,Oregon,Small,558804,44.254069,-121.149971,3081.5,America/Los_Angeles,EPA/NTAD layer
+ABE,KABE,Lehigh Valley International,Allentown,Pennsylvania,NonHub,419604,40.652363,-75.440406,393.7,America/New_York,EPA/NTAD layer
+AVP,KAVP,Wilkes-Barre/Scranton International,Avoca,Pennsylvania,NonHub,174061,41.338472,-75.723389,961.7,America/New_York,EPA/NTAD layer
+ERI,KERI,Erie International/Tom Ridge Field,Erie,Pennsylvania,NonHub,47206,42.083083,-80.173944,732.1,America/New_York,EPA/NTAD layer
+MDT,KMDT,Harrisburg International,Harrisburg,Pennsylvania,Small,654789,40.193192,-76.762619,310.0,America/New_York,EPA/NTAD layer
+JST,KJST,John Murtha Johnstown/Cambria County,Johnstown,Pennsylvania,NonHub,14253,40.315556,-78.834667,2284.2,America/New_York,EPA/NTAD layer
+LBE,KLBE,Arnold Palmer Regional,Latrobe,Pennsylvania,NonHub,76923,40.2731,-79.410326,1198.7,America/New_York,EPA/NTAD layer
+PHL,KPHL,Philadelphia International,Philadelphia,Pennsylvania,Large,13658669,39.872084,-75.240663,35.9,America/New_York,EPA/NTAD layer
+PIT,KPIT,Pittsburgh International,Pittsburgh,Pennsylvania,Medium,4493011,40.491417,-80.232694,1202.9,America/New_York,EPA/NTAD layer
+UNV,KUNV,State College Regional,State College,Pennsylvania,NonHub,138860,40.85,-77.847583,1231.3,America/New_York,EPA/NTAD layer
+BID,KBID,Block Island State,Block Island,Rhode Island,NonHub,15194,41.168111,-71.577833,107.9,America/New_York,EPA/NTAD layer
+PVD,KPVD,Rhode Island Tf Green International,Warwick,Rhode Island,Small,1732909,41.722333,-71.427722,54.0,America/New_York,EPA/NTAD layer
+WST,KWST,Westerly State,Westerly,Rhode Island,NonHub,12328,41.349633,-71.803417,81.1,America/New_York,EPA/NTAD layer
+CHS,KCHS,Charleston AFB/International,Charleston,South Carolina,Medium,3032751,32.898639,-80.040528,46.0,America/New_York,EPA/NTAD layer
+CAE,KCAE,Columbia Metro,Columbia,South Carolina,Small,593561,33.938838,-81.119536,235.9,America/New_York,EPA/NTAD layer
+FLO,KFLO,Florence Regional,Florence,South Carolina,NonHub,22732,34.185363,-79.723883,146.6,America/New_York,EPA/NTAD layer
+GSP,KGSP,Greenville Spartanburg International,Greer,South Carolina,Small,1258715,34.895671,-82.218859,963.6,America/New_York,EPA/NTAD layer
+HXD,KHXD,Hilton Head,Hilton Head Island,South Carolina,NonHub,103963,32.224495,-80.697401,19.3,America/New_York,EPA/NTAD layer
+MYR,KMYR,Myrtle Beach International,Myrtle Beach,South Carolina,Small,1658984,33.679741,-78.928321,25.0,America/New_York,EPA/NTAD layer
+ABR,KABR,Aberdeen Regional,Aberdeen,South Dakota,NonHub,22112,45.446798,-98.422441,1301.9,America/Chicago,EPA/NTAD layer
+PIR,KPIR,Pierre Regional,Pierre,South Dakota,NonHub,15877,44.382687,-100.285975,1744.3,America/Chicago,EPA/NTAD layer
+RAP,KRAP,Rapid City Regional,Rapid City,South Dakota,NonHub,345526,44.045333,-103.057361,3203.5,America/Denver,EPA/NTAD layer
+FSD,KFSD,Joe Foss Field,Sioux Falls,South Dakota,Small,655505,43.582018,-96.741925,1430.0,America/Chicago,EPA/NTAD layer
+ATY,KATY,Watertown Regional,Watertown,South Dakota,NonHub,15532,44.913972,-97.154722,1749.3,America/Chicago,EPA/NTAD layer
+TYS,KTYS,McGhee Tyson,Alcoa,Tennessee,Small,1382189,35.811091,-83.994067,986.4,America/New_York,EPA/NTAD layer
+TRI,KTRI,Tri-Cities,Bristol/Johnson/Kingsport,Tennessee,NonHub,220977,36.475209,-82.407415,1518.6,America/New_York,EPA/NTAD layer
+CHA,KCHA,Lovell Field,Chattanooga,Tennessee,Small,488021,35.035194,-85.203556,682.5,America/New_York,EPA/NTAD layer
+MEM,KMEM,Memphis International,Memphis,Tennessee,Medium,2399857,35.042411,-89.976679,340.9,America/Chicago,EPA/NTAD layer
+BNA,KBNA,Nashville International,Nashville,Tennessee,Large,11227196,36.124475,-86.678181,599.0,America/Chicago,EPA/NTAD layer
+ABI,KABI,Abilene Regional,Abilene,Texas,NonHub,79831,32.411333,-99.681889,1790.6,America/Chicago,EPA/NTAD layer
+AMA,KAMA,Rick Husband Amarillo International,Amarillo,Texas,NonHub,397983,35.219361,-101.705917,3606.7,America/Chicago,EPA/NTAD layer
+AUS,KAUS,Austin-Bergstrom International,Austin,Texas,Large,10833443,30.194527,-97.669876,541.5,America/Chicago,EPA/NTAD layer
+BPT,KBPT,Jack Brooks Regional,Beaumont,Texas,NonHub,32150,29.950831,-94.020699,14.8,America/Chicago,EPA/NTAD layer
+BRO,KBRO,Brownsville/South Padre Island International,Brownsville,Texas,NonHub,176056,25.906139,-97.426,22.4,America/Chicago,EPA/NTAD layer
+CLL,KCLL,Easterwood Field,College Station,Texas,NonHub,60072,30.588042,-96.362544,320.6,America/Chicago,EPA/NTAD layer
+CRP,KCRP,Corpus Christi International,Corpus Christi,Texas,NonHub,352215,27.772182,-97.502422,46.2,America/Chicago,EPA/NTAD layer
+DAL,KDAL,Dallas Love Field,Dallas,Texas,Medium,8559029,32.845945,-96.850877,486.9,America/Chicago,EPA/NTAD layer
+ELP,KELP,El Paso International,El Paso,Texas,Small,2018134,31.807333,-106.376361,3961.6,America/Denver,EPA/NTAD layer
+DFW,KDFW,Dallas-Fort Worth International,Fort Worth,Texas,Large,39246196,32.897233,-97.037695,606.4,America/Chicago,EPA/NTAD layer
+HRL,KHRL,Valley International,Harlingen,Texas,Small,536510,26.226559,-97.655312,36.3,America/Chicago,EPA/NTAD layer
+HOU,KHOU,William P Hobby,Houston,Texas,Medium,6800284,29.6458,-95.277232,46.3,America/Chicago,EPA/NTAD layer
+IAH,KIAH,George Bush Intcntl/Houston,Houston,Texas,Large,22228829,29.984435,-95.341442,95.8,America/Chicago,EPA/NTAD layer
+GRK,KGRK,Robert Gray AAF,Killeen,Texas,NonHub,113701,31.06725,-97.828917,1015.2,America/Chicago,EPA/NTAD layer
+LRD,KLRD,Laredo International,Laredo,Texas,NonHub,151114,27.544194,-99.461583,508.0,America/Chicago,EPA/NTAD layer
+GGG,KGGG,East Texas Regional,Longview,Texas,NonHub,32613,32.384,-94.7115,365.5,America/Chicago,EPA/NTAD layer
+LBB,KLBB,Lubbock Preston Smith International,Lubbock,Texas,Small,543363,33.663667,-101.820556,3282.4,America/Chicago,EPA/NTAD layer
+MFE,KMFE,McAllen International,McAllen,Texas,Small,513770,26.175833,-98.238611,107.2,America/Chicago,EPA/NTAD layer
+MAF,KMAF,Midland International Air And Space Port,Midland,Texas,Small,684416,31.942528,-102.201917,2872.1,America/Chicago,EPA/NTAD layer
+SJT,KSJT,San Angelo Regional/Mathis Field,San Angelo,Texas,NonHub,51865,31.357748,-100.496304,1918.6,America/Chicago,EPA/NTAD layer
+SAT,KSAT,San Antonio International,San Antonio,Texas,Medium,5336680,29.533958,-98.469057,809.1,America/Chicago,EPA/NTAD layer
+TYR,KTYR,Tyler Pounds Regional,Tyler,Texas,NonHub,50155,32.353547,-95.402978,543.9,America/Chicago,EPA/NTAD layer
+VCT,KVCT,Victoria Regional,Victoria,Texas,NonHub,11293,28.854206,-96.918732,115.1,America/Chicago,EPA/NTAD layer
+ACT,KACT,Waco Regional,Waco,Texas,NonHub,51867,31.612194,-97.230306,516.1,America/Chicago,EPA/NTAD layer
+SPS,KSPS,Sheppard AFB/Wichita Falls Municipal,Wichita Falls,Texas,NonHub,25075,33.9888,-98.491906,1019.1,America/Chicago,EPA/NTAD layer
+CDC,KCDC,Cedar City Regional,Cedar City,Utah,NonHub,11768,37.70097,-113.098851,5622.3,America/Denver,EPA/NTAD layer
+CNY,KCNY,Canyonlands Regional,Moab,Utah,NonHub,19310,38.757631,-109.753462,4579.2,America/Denver,EPA/NTAD layer
+PVU,KPVU,Provo Municipal,Provo,Utah,NonHub,415197,40.219167,-111.723361,4496.9,America/Denver,EPA/NTAD layer
+SLC,KSLC,Salt Lake City International,Salt Lake City,Utah,Large,12905245,40.788393,-111.977773,4230.9,America/Denver,EPA/NTAD layer
+SGU,KSGU,St George Regional,St. George,Utah,NonHub,136411,37.036378,-113.510303,2883.6,America/Denver,EPA/NTAD layer
+VEL,KVEL,Vernal Regional,Vernal,Utah,NonHub,13952,40.436078,-109.511422,5274.2,America/Denver,EPA/NTAD layer
+BTV,KBTV,Patrick Leahy Burlington International,Burlington,Vermont,Small,649491,44.471955,-73.153276,334.6,America/New_York,EPA/NTAD layer
+DCA,KDCA,Ronald Reagan Washington Ntl,Arlington,Virginia,Large,12365011,38.85144,-77.037721,14.1,America/New_York,EPA/NTAD layer
+CHO,KCHO,Charlottesville-Albemarle,Charlottesville-Albemarle Airport,Virginia,NonHub,308462,38.139643,-78.452344,640.1,America/New_York,EPA/NTAD layer
+IAD,KIAD,Washington Dulles International,Dulles,Virginia,Large,12073427,38.947456,-77.459929,312.3,America/New_York,EPA/NTAD layer
+RIC,KRIC,Richmond International,Highland Springs,Virginia,Medium,2399224,37.505181,-77.319739,167.5,America/New_York,EPA/NTAD layer
+PHF,KPHF,Newport News/Williamsburg International,Newport News,Virginia,NonHub,69529,37.131889,-76.492972,42.2,America/New_York,EPA/NTAD layer
+ORF,KORF,Norfolk International,Norfolk,Virginia,Small,2307887,36.894604,-76.201229,26.4,America/New_York,EPA/NTAD layer
+ROA,KROA,Roanoke/Blacksburg Regional (Woodrum Field),Roanoke,Virginia,NonHub,345561,37.325472,-79.975417,1175.2,America/New_York,EPA/NTAD layer
+LYH,KLYH,Lynchburg Regional/Preston Glenn Field,Timberlake,Virginia,NonHub,74730,37.325389,-79.201222,938.2,America/New_York,EPA/NTAD layer
+BLI,KBLI,Bellingham International,Bellingham,Washington,NonHub,311234,48.792694,-122.537528,171.0,America/Los_Angeles,EPA/NTAD layer
+EAT,KEAT,Pangborn Memorial,East Wenatchee,Washington,NonHub,27655,47.398806,-120.206833,1248.9,America/Los_Angeles,EPA/NTAD layer
+PAE,KPAE,Seattle Paine Field International,Everett,Washington,NonHub,306499,47.907318,-122.282094,606.9,America/Los_Angeles,EPA/NTAD layer
+FHR,KFHR,Friday Harbor,Friday Harbor,Washington,NonHub,12709,48.521972,-123.024361,112.7,America/Los_Angeles,EPA/NTAD layer
+PSC,KPSC,Tri-Cities,Pasco,Washington,NonHub,438076,46.264948,-119.1194,410.3,America/Los_Angeles,EPA/NTAD layer
+PUW,KPUW,Pullman/Moscow Regional,Pullman,Washington,NonHub,63835,46.741691,-117.111619,2566.6,America/Los_Angeles,EPA/NTAD layer
+BFI,KBFI,Boeing Field/King County International,Seattle,Washington,NonHub,27419,47.529972,-122.301944,21.6,America/Los_Angeles,EPA/NTAD layer
+SEA,KSEA,Seattle-Tacoma International,Seattle,Washington,Large,24594202,47.449889,-122.311778,432.3,America/Los_Angeles,EPA/NTAD layer
+GEG,KGEG,Spokane International,Spokane,Washington,Small,2002283,47.619028,-117.535222,2385.0,America/Los_Angeles,EPA/NTAD layer
+ALW,KALW,Walla Walla Regional,Walla Walla,Washington,NonHub,26465,46.092542,-118.284082,1194.4,America/Los_Angeles,EPA/NTAD layer
+YKM,KYKM,Yakima Air Trml/McAllister Field,Yakima,Washington,NonHub,24044,46.568167,-120.544062,1098.8,America/Los_Angeles,EPA/NTAD layer
+CRW,KCRW,West Virginia International Yeager,Charleston,West Virginia,NonHub,194896,38.376013,-81.592894,947.1,America/New_York,EPA/NTAD layer
+CKB,KCKB,North Central West Virginia,Clarksburg,West Virginia,NonHub,42736,39.297655,-80.227532,1223.5,America/New_York,EPA/NTAD layer
+HTS,KHTS,Tri-State/Milton J Ferguson Field,Huntington,West Virginia,NonHub,88888,38.368508,-82.56036,828.3,America/New_York,EPA/NTAD layer
+ATW,KATW,Appleton International,Appleton,Wisconsin,Small,474885,44.258093,-88.519072,918.0,America/Chicago,EPA/NTAD layer
+EAU,KEAU,Chippewa Valley Regional,Eau Claire,Wisconsin,NonHub,25856,44.865806,-91.48425,913.1,America/Chicago,EPA/NTAD layer
+GRB,KGRB,Green Bay/Austin Straubel International,Green Bay,Wisconsin,NonHub,330478,44.484634,-88.129713,695.1,America/Chicago,EPA/NTAD layer
+LSE,KLSE,La Crosse Regional,La Crosse,Wisconsin,NonHub,43681,43.879266,-91.256634,655.4,America/Chicago,EPA/NTAD layer
+MSN,KMSN,Dane County Regional/Truax Field,Madison,Wisconsin,Small,1037973,43.139879,-89.337504,886.6,America/Chicago,EPA/NTAD layer
+MKE,KMKE,General Mitchell International,Milwaukee,Wisconsin,Medium,2959810,42.946932,-87.897064,728.4,America/Chicago,EPA/NTAD layer
+CWA,KCWA,Central Wisconsin,Mosinee,Wisconsin,NonHub,84775,44.777783,-89.665911,1277.2,America/Chicago,EPA/NTAD layer
+RHI,KRHI,Rhinelander/Oneida County,Rhinelander,Wisconsin,NonHub,20986,45.630901,-89.466628,1623.3,America/Chicago,EPA/NTAD layer
+CPR,KCPR,Casper/Natrona County International,Casper,Wyoming,NonHub,87171,42.905875,-106.463649,5344.0,America/Denver,EPA/NTAD layer
+CYS,KCYS,Cheyenne Regional/Jerry Olson Field,Cheyenne,Wyoming,NonHub,13132,41.155639,-104.810472,6159.9,America/Denver,EPA/NTAD layer
+COD,KCOD,Yellowstone Regional,Cody,Wyoming,NonHub,34711,44.520194,-109.023813,5102.3,America/Denver,EPA/NTAD layer
+GCC,KGCC,Northeast Wyoming Regional,Gillette,Wyoming,NonHub,26784,44.348908,-105.539367,4365.1,America/Denver,EPA/NTAD layer
+JAC,KJAC,Jackson Hole,Jackson,Wyoming,Small,494827,43.607337,-110.737749,6451.3,America/Denver,EPA/NTAD layer
+LAR,KLAR,Laramie Regional,Laramie,Wyoming,NonHub,18094,41.312057,-105.674986,7283.7,America/Denver,EPA/NTAD layer
+RIW,KRIW,Central Wyoming Regional,Riverton,Wyoming,NonHub,15350,43.064238,-108.459841,5516.0,America/Denver,EPA/NTAD layer
+RKS,KRKS,Southwest Wyoming Regional,Rock Springs,Wyoming,NonHub,16158,41.594218,-109.065199,6764.6,America/Denver,EPA/NTAD layer
+SHR,KSHR,Sheridan County,Sheridan,Wyoming,NonHub,26641,44.769194,-106.980278,4021.1,America/Denver,EPA/NTAD layer
+PPG,NSTU,Pago Pago International,Pago Pago,American Samoa,NonHub,43467,-14.331662,-170.711503,31.2,Pacific/Pago_Pago,territory - use OSM/FAA ADIP
+GUM,PGUM,Guam International,Tamuning,Guam,Small,860519,13.483952,144.797129,305.0,Pacific/Guam,territory - use OSM/FAA ADIP
+GRO,PGRO,Benjamin Taisacan Manglona International,Northern Islands (Municipality),Pacific Islands,NonHub,11136,14.174349,145.241119,606.3,Pacific/Saipan,territory - verify
+GSN,PGSN,Francisco C Ada/Saipan International,Saipan,Pacific Islands,NonHub,218374,15.120249,145.729986,214.0,Pacific/Saipan,territory - verify
+TNI,PGWT,Francisco Manglona Borja/Tinian International,Tinian (Municipality),Pacific Islands,NonHub,26143,14.999231,145.619351,270.0,Pacific/Saipan,territory - verify
+BQN,TJBQ,Rafael Hernandez,Aguadilla,Puerto Rico,NonHub,432822,18.494852,-67.129442,237.7,America/Puerto_Rico,EPA/NTAD layer
+RVR,TJRV,Jose Aponte De La Torre,Ceiba,Puerto Rico,NonHub,19786,18.245112,-65.643424,38.5,America/Puerto_Rico,EPA/NTAD layer
+CPX,TJCP,Benjamin Rivera Noriega,Culebra,Puerto Rico,NonHub,18922,18.312972,-65.303889,42.9,America/Puerto_Rico,EPA/NTAD layer
+PSE,TJPS,Mercedita,Ponce,Puerto Rico,NonHub,142076,18.008778,-66.564528,36.7,America/Puerto_Rico,EPA/NTAD layer
+SIG,TJIG,Fernando Luis Ribas Dominicci,San Juan,Puerto Rico,NonHub,13447,18.456778,-66.098472,9.6,America/Puerto_Rico,EPA/NTAD layer
+SJU,TJSJ,Luis Munoz Marin International,San Juan,Puerto Rico,Medium,5985001,18.439399,-66.002133,9.6,America/Puerto_Rico,EPA/NTAD layer
+VQS,TJVQ,Antonio Rivera Rodriguez,Vieques,Puerto Rico,NonHub,28961,18.134811,-65.493617,49.0,America/Puerto_Rico,EPA/NTAD layer
+STT,TIST,Cyril E King,Charlotte Amalie,Virgin Islands,Small,705196,18.337306,-64.973333,23.6,America/St_Thomas,EPA/NTAD layer
+STX,TISX,Henry E Rohlsen,Christiansted,Virgin Islands,NonHub,235392,17.701537,-64.801982,73.2,America/St_Thomas,EPA/NTAD layer
